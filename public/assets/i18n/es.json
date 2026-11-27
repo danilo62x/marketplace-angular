@@ -1,0 +1,380 @@
+{
+  "brand": "Mercato",
+  "common": {
+    "search": "Buscar",
+    "noResults": "No se encontraron resultados",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "viewAll": "Ver todos",
+    "save": "Guardar",
+    "saved": "Cambios guardados",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "new": "Nuevo",
+    "theme": "Tema",
+    "loading": "Cargando..."
+  },
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "stores": "Tiendas",
+    "about": "Acerca de",
+    "cart": "Carrito",
+    "login": "Entrar",
+    "dashboard": "Panel",
+    "sellerArea": "Área del vendedor"
+  },
+  "footer": {
+    "tagline": "El marketplace que conecta miles de tiendas con millones de clientes.",
+    "privacy": "Privacidad",
+    "rights": "Todos los derechos reservados.",
+    "docs": "Documentación",
+    "help": "Ayuda"
+  },
+  "home": {
+    "badge": "Multi-tienda",
+    "heroTitle": "Todo lo que necesitas, de varias tiendas en un solo lugar",
+    "heroSubtitle": "Compra de vendedores seleccionados con seguridad, envío rápido y los mejores precios del marketplace.",
+    "shopNow": "Comprar ahora",
+    "exploreStores": "Explorar tiendas",
+    "categories": "Categorías",
+    "featured": "Productos destacados",
+    "topStores": "Tiendas destacadas",
+    "ctaTitle": "Vende en Mercato",
+    "ctaSubtitle": "Abre tu tienda, llega a millones de clientes y deja la logística y los pagos con nosotros.",
+    "ctaButton": "Empezar a vender"
+  },
+  "catalog": {
+    "title": "Productos",
+    "count": "{{count}} productos encontrados",
+    "searchPlaceholder": "Buscar productos o tiendas...",
+    "allCategories": "Todas las categorías",
+    "allStores": "Todas las tiendas",
+    "minPrice": "Precio mín.",
+    "maxPrice": "Precio máx.",
+    "anyRating": "Cualquier valoración",
+    "ratingPlus": "{{rating}} estrellas o más",
+    "reset": "Limpiar filtros",
+    "emptyTitle": "No se encontraron productos",
+    "emptyDesc": "Intenta ajustar los filtros o buscar otro término.",
+    "sort": {
+      "relevance": "Relevancia",
+      "priceAsc": "Menor precio",
+      "priceDesc": "Mayor precio",
+      "rating": "Mejor valorados",
+      "sales": "Más vendidos",
+      "newest": "Novedades"
+    }
+  },
+  "product": {
+    "addToCart": "Añadir",
+    "addedToCart": "Producto añadido al carrito",
+    "outOfStock": "Agotado",
+    "inStock": "{{count}} en stock",
+    "soldCount": "{{count}} vendidos",
+    "reviews": "Reseñas",
+    "noReviews": "Este producto aún no tiene reseñas.",
+    "sellerReply": "Respuesta del vendedor",
+    "related": "Productos relacionados",
+    "shipFast": "Envío rápido",
+    "buyerProtection": "Compra protegida",
+    "easyReturns": "Devolución fácil",
+    "notFoundTitle": "Producto no encontrado",
+    "notFoundDesc": "El producto que buscas no existe o fue eliminado.",
+    "backToCatalog": "Volver al catálogo"
+  },
+  "stores": {
+    "title": "Tiendas",
+    "count": "{{count}} tiendas activas",
+    "searchPlaceholder": "Buscar tiendas...",
+    "emptyTitle": "No se encontraron tiendas",
+    "emptyDesc": "Intenta buscar otro nombre."
+  },
+  "store": {
+    "productsCount": "{{count}} productos",
+    "products": "Productos de la tienda",
+    "noProductsTitle": "Sin productos",
+    "noProductsDesc": "Esta tienda aún no ha publicado productos.",
+    "notFoundTitle": "Tienda no encontrada",
+    "notFoundDesc": "La tienda que buscas no existe o fue eliminada.",
+    "backToStores": "Volver a las tiendas"
+  },
+  "cart": {
+    "title": "Carrito",
+    "summary": "{{items}} artículos · {{stores}} tiendas",
+    "clearAll": "Vaciar carrito",
+    "remove": "Quitar artículo",
+    "removeStore": "Quitar tienda",
+    "storeSubtotal": "Subtotal ({{count}} artículos)",
+    "orderSummary": "Resumen del pedido",
+    "subtotal": "Subtotal",
+    "shipping": "Envío",
+    "free": "Gratis",
+    "total": "Total",
+    "checkout": "Finalizar compra",
+    "checkoutDemo": "Pago de demostración — pedido no procesado",
+    "shippingNote": "Envío gratis en compras superiores a {{value}}",
+    "emptyTitle": "Tu carrito está vacío",
+    "emptyDesc": "Añade productos de una o más tiendas para continuar.",
+    "startShopping": "Empezar a comprar"
+  },
+  "about": {
+    "badge": "Acerca de Mercato",
+    "title": "Conectando tiendas y personas",
+    "intro": "Mercato es un marketplace multivendedor que reúne miles de tiendas en una única experiencia de compra, con pagos seguros, liquidaciones transparentes y logística integrada.",
+    "stats": {
+      "stores": "Tiendas asociadas",
+      "products": "Productos",
+      "customers": "Clientes",
+      "rating": "Valoración media"
+    },
+    "values": {
+      "multistore": { "title": "Varias tiendas, un carrito", "desc": "Compra de diferentes vendedores en un solo pedido." },
+      "secure": { "title": "Compra segura", "desc": "Protección al comprador y pago cifrado." },
+      "fast": { "title": "Envío rápido", "desc": "Logística integrada con seguimiento en tiempo real." },
+      "fair": { "title": "Liquidación justa", "desc": "Comisiones transparentes y pagos puntuales a los vendedores." }
+    },
+    "ctaTitle": "Únete a Mercato",
+    "ctaSubtitle": "Crea tu tienda en minutos y empieza a vender en todo el país.",
+    "ctaButton": "Abrir mi tienda"
+  },
+  "auth": {
+    "loginTitle": "Bienvenido de nuevo",
+    "loginSubtitle": "Accede al panel del vendedor",
+    "registerTitle": "Crea tu cuenta",
+    "registerSubtitle": "Empieza a vender en Mercato hoy",
+    "name": "Nombre completo",
+    "email": "Correo",
+    "password": "Contraseña",
+    "remember": "Recordarme",
+    "forgot": "¿Olvidaste la contraseña?",
+    "loginCta": "Entrar",
+    "registerCta": "Crear cuenta",
+    "loggingIn": "Entrando...",
+    "registering": "Creando cuenta...",
+    "loginSuccess": "Sesión iniciada con éxito",
+    "registerSuccess": "Cuenta creada con éxito",
+    "loginError": "No se pudo entrar. Verifica los datos.",
+    "noAccount": "¿No tienes una cuenta?",
+    "hasAccount": "¿Ya tienes una cuenta?",
+    "agree": "Acepto los términos de uso y la política de privacidad.",
+    "demoTitle": "Cuenta de demostración",
+    "demoHint": "Cualquier correo y contraseña funcionan en esta plantilla.",
+    "errors": {
+      "agree": "Debes aceptar los términos para continuar."
+    }
+  },
+  "appNav": {
+    "main": "Principal",
+    "store": "Mi tienda",
+    "finance": "Finanzas",
+    "account": "Cuenta",
+    "dashboard": "Panel",
+    "myProducts": "Mis productos",
+    "orders": "Pedidos",
+    "reviews": "Reseñas",
+    "payouts": "Liquidaciones",
+    "sellers": "Vendedores",
+    "settings": "Configuración",
+    "collapse": "Contraer menú",
+    "logout": "Salir",
+    "notifications": "Notificaciones",
+    "viewStorefront": "Ver tienda",
+    "viewPayouts": "Ver liquidaciones",
+    "proTitle": "Plan Pro",
+    "proDesc": "Tarifas más bajas y destaque en la vitrina"
+  },
+  "notifications": {
+    "newOrder": "Nuevo pedido {{name}}",
+    "payoutReady": "Liquidación de {{name}} disponible",
+    "newReview": "Nueva reseña en {{name}}"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "welcome": "Hola, {{name}} — mira el rendimiento del marketplace.",
+    "kpis": {
+      "sales": "Ventas",
+      "commission": "Comisión",
+      "orders": "Pedidos",
+      "toPayout": "A liquidar"
+    },
+    "salesTitle": "Ventas y comisión por período",
+    "salesLegend": { "sales": "Ventas", "commission": "Comisión" },
+    "topStoresTitle": "Mejores tiendas",
+    "topProductsTitle": "Mejores productos",
+    "recentOrders": "Pedidos recientes",
+    "pendingPayouts": "Liquidaciones pendientes",
+    "unitsSold": "{{count}} uds.",
+    "lastUpdated": "Actualizado el {{date}}"
+  },
+  "myProducts": {
+    "title": "Mis productos",
+    "subtitle": "{{count}} productos en tu tienda",
+    "add": "Nuevo producto",
+    "addTitle": "Crear producto",
+    "editTitle": "Editar producto",
+    "created": "Producto creado",
+    "updated": "Producto actualizado",
+    "removed": "Producto eliminado",
+    "columns": {
+      "product": "Producto",
+      "category": "Categoría",
+      "price": "Precio",
+      "stock": "Stock",
+      "sales": "Ventas"
+    },
+    "form": {
+      "name": "Nombre del producto",
+      "description": "Descripción",
+      "category": "Categoría",
+      "price": "Precio",
+      "priceOld": "Precio anterior (opcional)",
+      "stock": "Stock"
+    },
+    "errors": {
+      "name": "Ingresa el nombre del producto",
+      "price": "Ingresa un precio válido",
+      "stock": "El stock no puede ser negativo"
+    }
+  },
+  "orders": {
+    "title": "Pedidos",
+    "subtitle": "{{count}} pedidos",
+    "view": "Ver pedido",
+    "filterStatus": "Estado",
+    "allStatuses": "Todos los estados",
+    "from": "Desde",
+    "to": "Hasta",
+    "clear": "Limpiar",
+    "columns": {
+      "id": "Pedido",
+      "buyer": "Comprador",
+      "stores": "Tiendas",
+      "date": "Fecha",
+      "total": "Total",
+      "commission": "Comisión",
+      "status": "Estado"
+    },
+    "detailTitle": "Pedido {{id}}",
+    "items": "Artículos",
+    "qty": "{{qty}} uds.",
+    "payout": "Liquidación al vendedor",
+    "advanceStatus": "Avanzar estado",
+    "statusAdvanced": "Estado del pedido actualizado",
+    "completed": "Pedido completado",
+    "allStores": "Todas las tiendas"
+  },
+  "sellers": {
+    "title": "Vendedores",
+    "subtitle": "{{count}} tiendas en el marketplace",
+    "approve": "Aprobar",
+    "suspend": "Suspender",
+    "setCommission": "Definir comisión",
+    "approved": "{{name}} aprobado",
+    "suspended": "{{name}} suspendido",
+    "commissionSaved": "Comisión actualizada",
+    "commissionTitle": "Comisión · {{name}}",
+    "commissionLabel": "Porcentaje de comisión",
+    "columns": {
+      "store": "Tienda",
+      "products": "Productos",
+      "rating": "Valoración",
+      "commission": "Comisión",
+      "status": "Estado",
+      "joined": "Desde"
+    }
+  },
+  "payouts": {
+    "title": "Liquidaciones",
+    "subtitle": "Finanzas por vendedor: ventas, comisión y montos a liquidar.",
+    "commission": "Comisión",
+    "totalSales": "Ventas totales",
+    "totalCommission": "Comisión total",
+    "totalPending": "A liquidar",
+    "columns": {
+      "store": "Tienda",
+      "period": "Período",
+      "sales": "Ventas",
+      "commission": "Comisión",
+      "amount": "A liquidar",
+      "status": "Estado"
+    }
+  },
+  "reviews": {
+    "title": "Reseñas",
+    "subtitle": "{{count}} reseñas de clientes",
+    "filter": { "all": "Todas", "pending": "Sin responder" },
+    "reply": "Responder",
+    "yourReply": "Tu respuesta",
+    "awaitingReply": "Esperando respuesta",
+    "replyTitle": "Responder reseña",
+    "replyPlaceholder": "Escribe una respuesta al cliente...",
+    "replyPlaceholderHint": "",
+    "send": "Enviar respuesta",
+    "replySent": "Respuesta enviada"
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Gestiona tu perfil, tienda, comisiones y notificaciones.",
+    "tabs": {
+      "profile": "Perfil",
+      "store": "Tienda",
+      "commissions": "Comisiones",
+      "notifications": "Notificaciones"
+    },
+    "profile": {
+      "name": "Nombre",
+      "email": "Correo",
+      "role": "Cargo",
+      "changePhoto": "Cambiar foto",
+      "save": "Guardar perfil",
+      "saved": "Perfil actualizado"
+    },
+    "store": {
+      "name": "Nombre de la tienda",
+      "tagline": "Eslogan",
+      "location": "Ubicación",
+      "description": "Descripción",
+      "changeLogo": "Cambiar logo",
+      "saved": "Tienda actualizada"
+    },
+    "commissions": {
+      "currentRate": "Comisión actual del marketplace",
+      "desc": "Porcentaje cobrado sobre cada venta de tu tienda.",
+      "alerts": "Alertas de comisión",
+      "alertsDesc": "Recibe avisos cuando cambie la tarifa.",
+      "autoPayout": "Liquidación automática",
+      "autoPayoutDesc": "Transferir saldo automáticamente cada semana."
+    },
+    "notifications": {
+      "orders": "Nuevos pedidos",
+      "ordersDesc": "Avisar cuando se reciba un pedido.",
+      "payouts": "Liquidaciones",
+      "payoutsDesc": "Avisar cuando se procese una liquidación.",
+      "reviews": "Reseñas",
+      "reviewsDesc": "Avisar sobre nuevas reseñas de clientes.",
+      "marketing": "Novedades y promociones",
+      "marketingDesc": "Recibir consejos y ofertas del marketplace.",
+      "saved": "Preferencias guardadas"
+    }
+  },
+  "status": {
+    "order": { "pago": "Pagado", "enviado": "Enviado", "entregue": "Entregado" },
+    "seller": { "ativo": "Activo", "pendente": "Pendiente", "suspenso": "Suspendido" },
+    "payout": { "pendente": "Pendiente", "pago": "Pagado" }
+  },
+  "cookie": {
+    "title": "Usamos cookies",
+    "desc": "Usamos cookies para mejorar tu experiencia.",
+    "policy": "Política de cookies",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "desc": "La página que buscas no existe o fue movida.",
+    "home": "Ir al inicio",
+    "dashboard": "Ir al panel"
+  }
+}

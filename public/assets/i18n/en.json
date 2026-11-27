@@ -1,0 +1,380 @@
+{
+  "brand": "Mercato",
+  "common": {
+    "search": "Search",
+    "noResults": "No results found",
+    "previous": "Previous",
+    "next": "Next",
+    "viewAll": "View all",
+    "save": "Save",
+    "saved": "Changes saved",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "new": "New",
+    "theme": "Theme",
+    "loading": "Loading..."
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "stores": "Stores",
+    "about": "About",
+    "cart": "Cart",
+    "login": "Sign in",
+    "dashboard": "Dashboard",
+    "sellerArea": "Seller area"
+  },
+  "footer": {
+    "tagline": "The marketplace connecting thousands of stores to millions of customers.",
+    "privacy": "Privacy",
+    "rights": "All rights reserved.",
+    "docs": "Documentation",
+    "help": "Help"
+  },
+  "home": {
+    "badge": "Multi-store",
+    "heroTitle": "Everything you need, from many stores in one place",
+    "heroSubtitle": "Buy from curated sellers with security, fast shipping and the best marketplace prices.",
+    "shopNow": "Shop now",
+    "exploreStores": "Explore stores",
+    "categories": "Categories",
+    "featured": "Featured products",
+    "topStores": "Featured stores",
+    "ctaTitle": "Sell on Mercato",
+    "ctaSubtitle": "Open your store, reach millions of customers and let us handle logistics and payments.",
+    "ctaButton": "Start selling"
+  },
+  "catalog": {
+    "title": "Products",
+    "count": "{{count}} products found",
+    "searchPlaceholder": "Search products or stores...",
+    "allCategories": "All categories",
+    "allStores": "All stores",
+    "minPrice": "Min price",
+    "maxPrice": "Max price",
+    "anyRating": "Any rating",
+    "ratingPlus": "{{rating}} stars & up",
+    "reset": "Clear filters",
+    "emptyTitle": "No products found",
+    "emptyDesc": "Try adjusting the filters or searching for another term.",
+    "sort": {
+      "relevance": "Relevance",
+      "priceAsc": "Lowest price",
+      "priceDesc": "Highest price",
+      "rating": "Top rated",
+      "sales": "Best sellers",
+      "newest": "Newest"
+    }
+  },
+  "product": {
+    "addToCart": "Add",
+    "addedToCart": "Product added to cart",
+    "outOfStock": "Out of stock",
+    "inStock": "{{count}} in stock",
+    "soldCount": "{{count}} sold",
+    "reviews": "Reviews",
+    "noReviews": "This product has no reviews yet.",
+    "sellerReply": "Seller reply",
+    "related": "Related products",
+    "shipFast": "Fast shipping",
+    "buyerProtection": "Buyer protection",
+    "easyReturns": "Easy returns",
+    "notFoundTitle": "Product not found",
+    "notFoundDesc": "The product you are looking for does not exist or was removed.",
+    "backToCatalog": "Back to catalog"
+  },
+  "stores": {
+    "title": "Stores",
+    "count": "{{count}} active stores",
+    "searchPlaceholder": "Search stores...",
+    "emptyTitle": "No stores found",
+    "emptyDesc": "Try searching for another name."
+  },
+  "store": {
+    "productsCount": "{{count}} products",
+    "products": "Store products",
+    "noProductsTitle": "No products",
+    "noProductsDesc": "This store has not added products yet.",
+    "notFoundTitle": "Store not found",
+    "notFoundDesc": "The store you are looking for does not exist or was removed.",
+    "backToStores": "Back to stores"
+  },
+  "cart": {
+    "title": "Cart",
+    "summary": "{{items}} items · {{stores}} stores",
+    "clearAll": "Empty cart",
+    "remove": "Remove item",
+    "removeStore": "Remove store",
+    "storeSubtotal": "Subtotal ({{count}} items)",
+    "orderSummary": "Order summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "checkout": "Checkout",
+    "checkoutDemo": "Demo checkout — order not processed",
+    "shippingNote": "Free shipping on orders above {{value}}",
+    "emptyTitle": "Your cart is empty",
+    "emptyDesc": "Add products from one or more stores to continue.",
+    "startShopping": "Start shopping"
+  },
+  "about": {
+    "badge": "About Mercato",
+    "title": "Connecting stores and people",
+    "intro": "Mercato is a multi-vendor marketplace that brings thousands of stores into a single shopping experience, with secure payments, transparent payouts and integrated logistics.",
+    "stats": {
+      "stores": "Partner stores",
+      "products": "Products",
+      "customers": "Customers",
+      "rating": "Average rating"
+    },
+    "values": {
+      "multistore": { "title": "Many stores, one cart", "desc": "Buy from different sellers in a single order." },
+      "secure": { "title": "Secure shopping", "desc": "Buyer protection and encrypted payments." },
+      "fast": { "title": "Fast shipping", "desc": "Integrated logistics with real-time tracking." },
+      "fair": { "title": "Fair payouts", "desc": "Transparent commissions and on-time seller payouts." }
+    },
+    "ctaTitle": "Join Mercato",
+    "ctaSubtitle": "Create your store in minutes and start selling nationwide.",
+    "ctaButton": "Open my store"
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Access the seller dashboard",
+    "registerTitle": "Create your account",
+    "registerSubtitle": "Start selling on Mercato today",
+    "name": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "remember": "Remember me",
+    "forgot": "Forgot password?",
+    "loginCta": "Sign in",
+    "registerCta": "Create account",
+    "loggingIn": "Signing in...",
+    "registering": "Creating account...",
+    "loginSuccess": "Signed in successfully",
+    "registerSuccess": "Account created successfully",
+    "loginError": "Could not sign in. Check your details.",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "agree": "I agree to the terms of use and privacy policy.",
+    "demoTitle": "Demo account",
+    "demoHint": "Any email and password work in this template.",
+    "errors": {
+      "agree": "You must accept the terms to continue."
+    }
+  },
+  "appNav": {
+    "main": "Main",
+    "store": "My store",
+    "finance": "Finance",
+    "account": "Account",
+    "dashboard": "Dashboard",
+    "myProducts": "My products",
+    "orders": "Orders",
+    "reviews": "Reviews",
+    "payouts": "Payouts",
+    "sellers": "Sellers",
+    "settings": "Settings",
+    "collapse": "Collapse menu",
+    "logout": "Log out",
+    "notifications": "Notifications",
+    "viewStorefront": "View store",
+    "viewPayouts": "View payouts",
+    "proTitle": "Pro plan",
+    "proDesc": "Lower fees and featured placement"
+  },
+  "notifications": {
+    "newOrder": "New order {{name}}",
+    "payoutReady": "Payout of {{name}} available",
+    "newReview": "New review on {{name}}"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Hi, {{name}} — here's your marketplace performance.",
+    "kpis": {
+      "sales": "Sales",
+      "commission": "Commission",
+      "orders": "Orders",
+      "toPayout": "To payout"
+    },
+    "salesTitle": "Sales & commission over time",
+    "salesLegend": { "sales": "Sales", "commission": "Commission" },
+    "topStoresTitle": "Top stores",
+    "topProductsTitle": "Top products",
+    "recentOrders": "Recent orders",
+    "pendingPayouts": "Pending payouts",
+    "unitsSold": "{{count}} units",
+    "lastUpdated": "Updated on {{date}}"
+  },
+  "myProducts": {
+    "title": "My products",
+    "subtitle": "{{count}} products in your store",
+    "add": "New product",
+    "addTitle": "Add product",
+    "editTitle": "Edit product",
+    "created": "Product created",
+    "updated": "Product updated",
+    "removed": "Product removed",
+    "columns": {
+      "product": "Product",
+      "category": "Category",
+      "price": "Price",
+      "stock": "Stock",
+      "sales": "Sales"
+    },
+    "form": {
+      "name": "Product name",
+      "description": "Description",
+      "category": "Category",
+      "price": "Price",
+      "priceOld": "Old price (optional)",
+      "stock": "Stock"
+    },
+    "errors": {
+      "name": "Enter the product name",
+      "price": "Enter a valid price",
+      "stock": "Stock cannot be negative"
+    }
+  },
+  "orders": {
+    "title": "Orders",
+    "subtitle": "{{count}} orders",
+    "view": "View order",
+    "filterStatus": "Status",
+    "allStatuses": "All statuses",
+    "from": "From",
+    "to": "To",
+    "clear": "Clear",
+    "columns": {
+      "id": "Order",
+      "buyer": "Buyer",
+      "stores": "Stores",
+      "date": "Date",
+      "total": "Total",
+      "commission": "Commission",
+      "status": "Status"
+    },
+    "detailTitle": "Order {{id}}",
+    "items": "Items",
+    "qty": "{{qty}} units",
+    "payout": "Seller payout",
+    "advanceStatus": "Advance status",
+    "statusAdvanced": "Order status updated",
+    "completed": "Order completed",
+    "allStores": "All stores"
+  },
+  "sellers": {
+    "title": "Sellers",
+    "subtitle": "{{count}} stores in the marketplace",
+    "approve": "Approve",
+    "suspend": "Suspend",
+    "setCommission": "Set commission",
+    "approved": "{{name}} approved",
+    "suspended": "{{name}} suspended",
+    "commissionSaved": "Commission updated",
+    "commissionTitle": "Commission · {{name}}",
+    "commissionLabel": "Commission percentage",
+    "columns": {
+      "store": "Store",
+      "products": "Products",
+      "rating": "Rating",
+      "commission": "Commission",
+      "status": "Status",
+      "joined": "Since"
+    }
+  },
+  "payouts": {
+    "title": "Payouts",
+    "subtitle": "Finance per seller: sales, commission and amounts to transfer.",
+    "commission": "Commission",
+    "totalSales": "Total sales",
+    "totalCommission": "Total commission",
+    "totalPending": "To payout",
+    "columns": {
+      "store": "Store",
+      "period": "Period",
+      "sales": "Sales",
+      "commission": "Commission",
+      "amount": "To payout",
+      "status": "Status"
+    }
+  },
+  "reviews": {
+    "title": "Reviews",
+    "subtitle": "{{count}} customer reviews",
+    "filter": { "all": "All", "pending": "Unanswered" },
+    "reply": "Reply",
+    "yourReply": "Your reply",
+    "awaitingReply": "Awaiting reply",
+    "replyTitle": "Reply to review",
+    "replyPlaceholder": "Write a reply to the customer...",
+    "replyPlaceholderHint": "",
+    "send": "Send reply",
+    "replySent": "Reply sent"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your profile, store, commissions and notifications.",
+    "tabs": {
+      "profile": "Profile",
+      "store": "Store",
+      "commissions": "Commissions",
+      "notifications": "Notifications"
+    },
+    "profile": {
+      "name": "Name",
+      "email": "Email",
+      "role": "Role",
+      "changePhoto": "Change photo",
+      "save": "Save profile",
+      "saved": "Profile updated"
+    },
+    "store": {
+      "name": "Store name",
+      "tagline": "Tagline",
+      "location": "Location",
+      "description": "Description",
+      "changeLogo": "Change logo",
+      "saved": "Store updated"
+    },
+    "commissions": {
+      "currentRate": "Current marketplace commission",
+      "desc": "Percentage charged on each sale from your store.",
+      "alerts": "Commission alerts",
+      "alertsDesc": "Get notified when the rate changes.",
+      "autoPayout": "Automatic payout",
+      "autoPayoutDesc": "Transfer balance automatically every week."
+    },
+    "notifications": {
+      "orders": "New orders",
+      "ordersDesc": "Notify when an order is received.",
+      "payouts": "Payouts",
+      "payoutsDesc": "Notify when a payout is processed.",
+      "reviews": "Reviews",
+      "reviewsDesc": "Notify about new customer reviews.",
+      "marketing": "News & promotions",
+      "marketingDesc": "Receive marketplace tips and offers.",
+      "saved": "Preferences saved"
+    }
+  },
+  "status": {
+    "order": { "pago": "Paid", "enviado": "Shipped", "entregue": "Delivered" },
+    "seller": { "ativo": "Active", "pendente": "Pending", "suspenso": "Suspended" },
+    "payout": { "pendente": "Pending", "pago": "Paid" }
+  },
+  "cookie": {
+    "title": "We use cookies",
+    "desc": "We use cookies to improve your experience.",
+    "policy": "Cookie policy",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "desc": "The page you are looking for does not exist or was moved.",
+    "home": "Go home",
+    "dashboard": "Go to dashboard"
+  }
+}
